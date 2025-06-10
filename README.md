@@ -1,18 +1,28 @@
 ## Multiple Object Stitching for Unsupervised Representation Learning
 
-### 1. Requirements
+This repository is the official implementation of "Multiple Object Stitching for Unsupervised Representation Learning".
+
+[[Paper](https://arxiv.org/abs/2506.07364)]    [[BibTex](#Citation)]    
+
+### 1. Introduction
+
+Contrastive learning for single object centric images has achieved remarkable progress on unsupervised representation, but suffering inferior performance on the widespread images with multiple objects. In this paper, we propose a simple but effective method, Multiple Object Stitching (MOS), to refine the unsupervised representation for multi-object images. Specifically, we construct the multi-object images by stitching the single object centric ones, where the objects in the synthesized multi-object images are predetermined. Hence, compared to the existing contrastive methods, our method provides additional object correspondences between multi-object images without human annotations. In this manner, our method pays more attention to the representations of each object in multi-object image, thus providing more detailed representations for complicated downstream tasks, such as object detection and semantic segmentation.
+
+![](images/overview.png)
+
+### 2. Requirements
 
 ```
 conda create -n mos python=3.8
 pip install -r requirements.txt
 ```
 
-### 2. Datasets
+### 3. Datasets
 
 Torchvision provides `CIFAR10`, `CIFAR100` datasets. The root paths of data are respectively set to `./dataset/cifar10`
 and `./dataset/cifar100`. 
 
-### 3. Trained Model Weights & Accuracy
+### 4. Trained Model Weights & Main Results
 
 |      Dataset      |      Training (#Epochs)      |                                 ViT-Tiny/2                                 |                                 ViT-Small/2                                 |                                 ViT-Base/2                                 |
 | :----------------: | :--------------------------: | :-------------------------------------------------------------------------: | :-------------------------------------------------------------------------: | :-------------------------------------------------------------------------: |
@@ -29,7 +39,7 @@ and `./dataset/cifar100`.
 |                    |        Finetune (100)        | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/gb02hRBb) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/gb02hRBb) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/gb02hRBb) |
 |                    | **Finetune  Accuracy** |                                    83.7%                                    |                                    86.1%                                    |                                    86.2%                                    |
 
-### 4. Usage: Pretraining
+### 5. Usage: Pretraining
 
 #### ViT-Small with 1-node (8-GPU) training
 
@@ -39,7 +49,7 @@ Set hyperparameter, dataset and GPUs in config/pretrain/vit_small_pretrain.py an
 python main_pretrain.py --arch vit-small
 ```
 
-### 5. Usage: KNN
+### 6. Usage: KNN
 
 Set hyperparameter, dataset and GPUs in config/knn/knn.py and run the following command
 
@@ -47,7 +57,7 @@ Set hyperparameter, dataset and GPUs in config/knn/knn.py and run the following 
 python main_knn.py --arch vit-small --pretrained-weights /path/to/pretrained-weights.pth
 ```
 
-### 6. Usage: Linear Classification
+### 7. Usage: Linear Classification
 
 Set hyperparameter, dataset and GPUs in config/linear/vit_small_linear.py and run the following command:
 
@@ -55,10 +65,28 @@ Set hyperparameter, dataset and GPUs in config/linear/vit_small_linear.py and ru
 python main_linear.py --arch vit-small --pretrained-weights /path/to/pretrained-weights.pth
 ```
 
-### 7. Usage: End-to-End Fine-tuning
+### 8. Usage: End-to-End Fine-tuning
 
 Set hyperparameter, dataset and GPUs in config/finetuning/vit_small_finetuning.py and run the following command
 
 ```bash
 python python main_finetune.py --arch vit-small --pretrained-weights /path/to/pretrained-weights.pth
 ```
+
+### License
+
+This project is under the CC-BY-NC 4.0 license. See [LICENSE](LICENSE) for details.
+
+### Citation
+
+```bibtex
+@article{tang2025compact,
+  author  = {Tang, Hao and Shen, Chengchao},
+  title   = {Learning Compact Vision Tokens for Efficient Large Multimodal Models},
+  journal = {arXiv preprint arXiv:2506.07138},
+  year    = {2025},
+}
+```
+
+
+
