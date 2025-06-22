@@ -2,7 +2,7 @@
 
 This repository is the official implementation of "Multiple Object Stitching for Unsupervised Representation Learning".
 
-[[Paper](https://arxiv.org/abs/2506.07364)]    [[BibTex](#Citation)]    
+[[Paper](https://arxiv.org/abs/2506.07364)]    [[BibTex](#Citation)]    [[ model weights]](https://csueducn-my.sharepoint.com/:f:/g/personal/221258_csu_edu_cn/Eo_AYSC_1cJHvscy_EgnFyYBI1to9hV2LE1zSZjpMTMjXQ?e=8JOPjK)
 
 ### 1. Introduction
 
@@ -24,19 +24,15 @@ and `./dataset/cifar100`.
 
 ### 4. Trained Model Weights & Main Results
 
+[[weights download link]](https://csueducn-my.sharepoint.com/:f:/g/personal/221258_csu_edu_cn/Eo_AYSC_1cJHvscy_EgnFyYBI1to9hV2LE1zSZjpMTMjXQ?e=8JOPjK)
+
 |      Dataset      |      Training (#Epochs)      |                                 ViT-Tiny/2                                 |                                 ViT-Small/2                                 |                                 ViT-Base/2                                 |
 | :----------------: | :--------------------------: | :-------------------------------------------------------------------------: | :-------------------------------------------------------------------------: | :-------------------------------------------------------------------------: |
-| **CIFAR10** |        Pretrain (800)        | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/ZHkG1ZKK) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/ZHkG1ZKK) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/ZHkG1ZKK) |
-|                    |    **KNN Accuracy**    |                                    93.2%                                    |                                    95.1%                                    |                                    95.1%                                    |
-|                    |         Linear (100)         | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/ZHkG1ZKK) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/ZHkG1ZKK) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/ZHkG1ZKK) |
+| **CIFAR10** |    **KNN Accuracy**    |                                    93.2%                                    |                                    95.1%                                    |                                    95.1%                                    |
 |                    |  **Linear Accuracy**  |                                    94.8%                                    |                                    96.3%                                    |                                    96.4%                                    |
-|                    |        Finetune (100)        | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/ZHkG1ZKK) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/ZHkG1ZKK) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/ZHkG1ZKK) |
 |                    | **Finetune Accuracy** |                                    97.6%                                    |                                    98.3%                                    |                                    98.3%                                    |
-| **CIFAR100** |        Pretrain (800)        | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/gb02hRBb) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/gb02hRBb) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/gb02hRBb) |
-|                    |    **KNN Accuracy**    |                                    67.8%                                    |                                    73.5%                                    |                                    74.4%                                    |
-|                    |         Linear (100)         | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/gb02hRBb) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/gb02hRBb) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/gb02hRBb) |
+| **CIFAR100** |    **KNN Accuracy**    |                                    67.8%                                    |                                    73.5%                                    |                                    74.4%                                    |
 |                    |  **Linear Accuracy**  |                                    73.5%                                    |                                    78.5%                                    |                                    79.6%                                    |
-|                    |        Finetune (100)        | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/gb02hRBb) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/gb02hRBb) | [link](https://mega.nz/folder/pKNhDK7C#d9srl7sYm53iRrZWJN5Liw/folder/gb02hRBb) |
 |                    | **Finetune  Accuracy** |                                    83.7%                                    |                                    86.1%                                    |                                    86.2%                                    |
 
 ### 5. Usage: Pretraining
