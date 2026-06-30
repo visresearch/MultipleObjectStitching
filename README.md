@@ -2,7 +2,7 @@
 
 This repository is the official implementation of "Multiple Object Stitching for Unsupervised Representation Learning".
 
-[[Paper](https://arxiv.org/abs/2506.07364)]    [[BibTex](#Citation)]    [[ model weights]](https://csueducn-my.sharepoint.com/:f:/g/personal/221258_csu_edu_cn/Eo_AYSC_1cJHvscy_EgnFyYBI1to9hV2LE1zSZjpMTMjXQ?e=8JOPjK)
+[[Paper](https://arxiv.org/abs/2506.07364)]    [[BibTex](#Citation)]    [[ model weights]](https://huggingface.co/visresearch/MOS/tree/main)
 
 ### 1. Introduction
 
