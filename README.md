@@ -24,7 +24,7 @@ and `./dataset/cifar100`.
 
 ### 4. Trained Model Weights & Main Results
 
-[[weights download link]](https://csueducn-my.sharepoint.com/:f:/g/personal/221258_csu_edu_cn/Eo_AYSC_1cJHvscy_EgnFyYBI1to9hV2LE1zSZjpMTMjXQ?e=8JOPjK)
+[[weights download link]](https://huggingface.co/visresearch/MOS/tree/main)
 
 |      Dataset      |      Training (#Epochs)      |                                 ViT-Tiny/2                                 |                                 ViT-Small/2                                 |                                 ViT-Base/2                                 |
 | :----------------: | :--------------------------: | :-------------------------------------------------------------------------: | :-------------------------------------------------------------------------: | :-------------------------------------------------------------------------: |
